@@ -1,0 +1,241 @@
+﻿order_id,order_date,year_month,country_code,country_name,region,channel_code,channel_name,channel_group,book_id,title,rating,quantity,discount_rate,unit_price_gbp,revenue_gbp,revenue_eur
+ORD000187,2025-01-03,2025-01,FR,France,Europe,WEB,Website,Owned,BOOK00020,It's Only the Himalayas,2,2,0.0,45.17,90.34,108.15
+ORD000291,2025-01-03,2025-01,IT,Italy,Europe,WEB,Website,Owned,BOOK00016,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",3,3,0.1,57.25,154.58,185.04
+ORD000158,2025-01-05,2025-01,DE,Germany,Europe,WEB,Website,Owned,BOOK00003,Soumission,1,2,0.0,50.1,100.2,119.95
+ORD000092,2025-01-10,2025-01,FR,France,Europe,APP,Mobile App,Owned,BOOK00018,Mesaerion: The Best Science Fiction Stories 1800-1849,1,5,0.25,37.59,140.96,168.75
+ORD000058,2025-01-11,2025-01,ES,Spain,Europe,APP,Mobile App,Owned,BOOK00018,Mesaerion: The Best Science Fiction Stories 1800-1849,1,2,0.1,37.59,67.66,81.0
+ORD000297,2025-01-11,2025-01,FR,France,Europe,APP,Mobile App,Owned,BOOK00006,The Requiem Red,1,2,0.15,22.65,38.5,46.09
+ORD000237,2025-01-13,2025-01,FR,France,Europe,WEB,Website,Owned,BOOK00019,Libertarianism for Beginners,2,3,0.0,51.33,153.99,184.34
+ORD000027,2025-01-14,2025-01,ES,Spain,Europe,MKT,Marketplace,Partner,BOOK00002,Tipping the Velvet,1,2,0.1,53.74,96.73,115.8
+ORD000069,2025-01-14,2025-01,PT,Portugal,Europe,WEB,Website,Owned,BOOK00020,It's Only the Himalayas,2,4,0.15,45.17,153.58,183.85
+ORD000177,2025-01-15,2025-01,FR,France,Europe,WEB,Website,Owned,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,2,0.0,22.6,45.2,54.11
+ORD000347,2025-01-16,2025-01,DE,Germany,Europe,WEB,Website,Owned,BOOK00019,Libertarianism for Beginners,2,5,0.3,51.33,179.65,215.07
+ORD000126,2025-01-18,2025-01,IT,Italy,Europe,MKT,Marketplace,Partner,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,1,0.05,33.34,31.67,37.92
+ORD000147,2025-01-20,2025-01,NL,Unknown (NL),,WEB,Website,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,3,0.2,33.34,80.02,95.79
+ORD000009,2025-01-22,2025-01,DE,Germany,Europe,WEB,Website,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,3,0.15,33.34,85.02,101.77
+ORD000080,2025-01-23,2025-01,BE,Belgium,Europe,WEB,Website,Owned,BOOK00017,Olio,1,3,0.1,23.88,64.48,77.18
+ORD000175,2025-01-23,2025-01,BE,Belgium,Europe,MKT,Marketplace,Partner,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,4,0.2,33.34,106.69,127.72
+ORD000292,2025-01-23,2025-01,FR,France,Europe,APP,Mobile App,Owned,BOOK00016,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",3,2,0.05,57.25,108.77,130.21
+ORD000300,2025-01-23,2025-01,DE,Germany,Europe,WEB,Website,Owned,BOOK00003,Soumission,1,2,0.05,50.1,95.19,113.95
+ORD000111,2025-01-24,2025-01,FR,France,Europe,APP,Mobile App,Owned,BOOK00015,Rip it Up and Start Again,5,5,0.0,35.02,175.1,209.61
+ORD000014,2025-01-25,2025-01,DE,Germany,Europe,WEB,Website,Owned,BOOK00011,"Starving Hearts (Triangular Trade Trilogy, #1)",2,1,0.35,13.99,9.09,10.89
+ORD000184,2025-01-25,2025-01,BE,Belgium,Europe,WEB,Website,Owned,BOOK00019,Libertarianism for Beginners,2,1,0.25,51.33,38.5,46.09
+ORD000209,2025-01-25,2025-01,PT,Portugal,Europe,WEB,Website,Owned,BOOK00006,The Requiem Red,1,5,0.1,22.65,101.92,122.01
+ORD000290,2025-01-27,2025-01,BE,Belgium,Europe,MKT,Marketplace,Partner,BOOK00011,"Starving Hearts (Triangular Trade Trilogy, #1)",2,1,0.05,13.99,13.29,15.91
+ORD000206,2025-01-28,2025-01,PT,Portugal,Europe,WEB,Website,Owned,BOOK00013,Set Me Free,5,8,0.2,17.46,111.74,133.77
+ORD000262,2025-01-28,2025-01,FR,France,Europe,WEB,Website,Owned,BOOK00002,Tipping the Velvet,1,3,0.15,53.74,137.04,164.05
+ORD000056,2025-01-30,2025-01,NL,Unknown (NL),,MKT,Marketplace,Partner,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,1,0.1,22.6,20.34,24.35
+ORD000124,2025-01-30,2025-01,BE,Belgium,Europe,WEB,Website,Owned,BOOK00001,A Light in the Attic,3,1,0.15,51.77,44.0,52.68
+ORD000135,2025-01-30,2025-01,DE,Germany,Europe,MKT,Marketplace,Partner,BOOK00017,Olio,1,1,0.0,23.88,23.88,28.59
+ORD000271,2025-01-30,2025-01,DE,Germany,Europe,WEB,Website,Owned,BOOK00002,Tipping the Velvet,1,1,0.1,53.74,48.37,57.9
+ORD000360,2025-02-01,2025-02,FR,France,Europe,WEB,Website,Owned,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,1,0.15,17.93,15.24,18.24
+ORD000089,2025-02-02,2025-02,PT,Portugal,Europe,WEB,Website,Owned,BOOK00004,Sharp Objects,4,2,0.2,47.82,76.51,91.59
+ORD000145,2025-02-02,2025-02,IT,Italy,Europe,MKT,Marketplace,Partner,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,8,0.15,22.6,153.68,183.97
+ORD000228,2025-02-04,2025-02,BE,Belgium,Europe,WEB,Website,Owned,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,4,0.0,22.6,90.4,108.22
+ORD000174,2025-02-05,2025-02,NL,Unknown (NL),,WEB,Website,Owned,BOOK00014,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),5,2,0.35,52.29,67.98,81.38
+ORD000246,2025-02-05,2025-02,PT,Portugal,Europe,APP,Mobile App,Owned,BOOK00020,It's Only the Himalayas,2,2,0.05,45.17,85.82,102.74
+ORD000301,2025-02-05,2025-02,FR,France,Europe,WEB,Website,Owned,BOOK00020,It's Only the Himalayas,2,2,0.0,45.17,90.34,108.15
+ORD000253,2025-02-07,2025-02,FR,France,Europe,WEB,Website,Owned,BOOK00002,Tipping the Velvet,1,1,0.3,53.74,37.62,45.03
+ORD000148,2025-02-09,2025-02,FR,France,Europe,APP,Mobile App,Owned,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,3,0.0,22.6,67.8,81.16
+ORD000286,2025-02-10,2025-02,DE,Germany,Europe,MKT,Marketplace,Partner,BOOK00020,It's Only the Himalayas,2,1,0.0,45.17,45.17,54.07
+ORD000017,2025-02-12,2025-02,DE,Germany,Europe,WEB,Website,Owned,BOOK00004,Sharp Objects,4,1,0.0,47.82,47.82,57.25
+ORD000261,2025-02-12,2025-02,ES,Spain,Europe,APP,Mobile App,Owned,BOOK00017,Olio,1,4,0.0,23.88,95.52,114.35
+ORD000329,2025-02-14,2025-02,FR,France,Europe,WEB,Website,Owned,BOOK00016,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",3,1,0.0,57.25,57.25,68.53
+ORD000031,2025-02-15,2025-02,DE,Germany,Europe,WEB,Website,Owned,BOOK00012,Shakespeare's Sonnets,4,5,0.15,20.66,87.8,105.11
+ORD000035,2025-02-15,2025-02,PT,Portugal,Europe,WEB,Website,Owned,BOOK00012,Shakespeare's Sonnets,4,2,0.25,20.66,30.99,37.1
+ORD000159,2025-02-17,2025-02,IT,Italy,Europe,WEB,Website,Owned,BOOK00012,Shakespeare's Sonnets,4,1,0.15,20.66,17.56,21.02
+ORD000229,2025-02-18,2025-02,BE,Belgium,Europe,APP,Mobile App,Owned,BOOK00003,Soumission,1,1,0.2,50.1,40.08,47.98
+ORD000057,2025-02-20,2025-02,ES,Spain,Europe,MKT,Marketplace,Partner,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,2,0.05,33.34,63.35,75.83
+ORD000309,2025-02-20,2025-02,IE,Ireland,Europe,APP,Mobile App,Owned,BOOK00020,It's Only the Himalayas,2,1,0.0,45.17,45.17,54.07
+ORD000215,2025-02-22,2025-02,ES,Spain,Europe,WEB,Website,Owned,BOOK00011,"Starving Hearts (Triangular Trade Trilogy, #1)",2,1,0.1,13.99,12.59,15.07
+ORD000279,2025-02-22,2025-02,FR,France,Europe,WEB,Website,Owned,BOOK00011,"Starving Hearts (Triangular Trade Trilogy, #1)",2,1,0.1,13.99,12.59,15.07
+ORD000294,2025-02-22,2025-02,ES,Spain,Europe,WEB,Website,Owned,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,1,0.2,22.6,18.08,21.64
+ORD000062,2025-02-24,2025-02,NL,Unknown (NL),,WEB,Website,Owned,BOOK00014,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),5,4,0.05,52.29,198.7,237.87
+ORD000212,2025-02-26,2025-02,PT,Portugal,Europe,WEB,Website,Owned,BOOK00012,Shakespeare's Sonnets,4,2,0.1,20.66,37.19,44.52
+ORD000319,2025-02-26,2025-02,FR,France,Europe,WEB,Website,Owned,BOOK00011,"Starving Hearts (Triangular Trade Trilogy, #1)",2,3,0.0,13.99,41.97,50.24
+ORD000071,2025-02-27,2025-02,ES,Spain,Europe,WEB,Website,Owned,BOOK00015,Rip it Up and Start Again,5,2,0.15,35.02,59.53,71.27
+ORD000204,2025-03-01,2025-03,IT,Italy,Europe,MKT,Marketplace,Partner,BOOK00002,Tipping the Velvet,1,1,0.2,53.74,42.99,51.47
+ORD000288,2025-03-01,2025-03,IT,Italy,Europe,APP,Mobile App,Owned,BOOK00006,The Requiem Red,1,2,0.15,22.65,38.5,46.09
+ORD000326,2025-03-01,2025-03,FR,France,Europe,APP,Mobile App,Owned,BOOK00003,Soumission,1,1,0.3,50.1,35.07,41.98
+ORD000149,2025-03-02,2025-03,ES,Spain,Europe,APP,Mobile App,Owned,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,3,0.0,17.93,53.79,64.39
+ORD000311,2025-03-02,2025-03,DE,Germany,Europe,WEB,Website,Owned,BOOK00020,It's Only the Himalayas,2,8,0.0,45.17,361.36,432.58
+ORD000336,2025-03-02,2025-03,PT,Portugal,Europe,WEB,Website,Owned,BOOK00002,Tipping the Velvet,1,3,0.15,53.74,137.04,164.05
+ORD000348,2025-03-02,2025-03,BE,Belgium,Europe,WEB,Website,Owned,BOOK00016,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",3,3,0.2,57.25,137.4,164.48
+ORD000231,2025-03-04,2025-03,ES,Spain,Europe,WEB,Website,Owned,BOOK00006,The Requiem Red,1,5,0.25,22.65,84.94,101.68
+ORD000359,2025-03-05,2025-03,DE,Germany,Europe,MKT,Marketplace,Partner,BOOK00017,Olio,1,4,0.1,23.88,85.97,102.91
+ORD000097,2025-03-06,2025-03,NL,Unknown (NL),,WEB,Website,Owned,BOOK00004,Sharp Objects,4,2,0.1,47.82,86.08,103.04
+ORD000160,2025-03-06,2025-03,FR,France,Europe,APP,Mobile App,Owned,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,1,0.25,17.93,13.45,16.1
+ORD000259,2025-03-06,2025-03,FR,France,Europe,WEB,Website,Owned,BOOK00017,Olio,1,2,0.1,23.88,42.98,51.46
+ORD000074,2025-03-09,2025-03,NL,Unknown (NL),,APP,Mobile App,Owned,BOOK00012,Shakespeare's Sonnets,4,3,0.15,20.66,52.68,63.07
+ORD000002,2025-03-10,2025-03,FR,France,Europe,MKT,Marketplace,Partner,BOOK00020,It's Only the Himalayas,2,4,0.15,45.17,153.58,183.85
+ORD000006,2025-03-10,2025-03,IT,Italy,Europe,WEB,Website,Owned,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,2,0.25,17.93,26.89,32.2
+ORD000355,2025-03-10,2025-03,DE,Germany,Europe,WEB,Website,Owned,BOOK00001,A Light in the Attic,3,4,0.15,51.77,176.02,210.71
+ORD000026,2025-03-11,2025-03,ES,Spain,Europe,APP,Mobile App,Owned,BOOK00006,The Requiem Red,1,2,0.0,22.65,45.3,54.23
+ORD000076,2025-03-11,2025-03,ES,Spain,Europe,WEB,Website,Owned,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,2,0.05,17.93,34.07,40.78
+ORD000275,2025-03-12,2025-03,ES,Spain,Europe,WEB,Website,Owned,BOOK00006,The Requiem Red,1,2,0.0,22.65,45.3,54.23
+ORD000287,2025-03-12,2025-03,IT,Italy,Europe,WEB,Website,Owned,BOOK00002,Tipping the Velvet,1,1,0.15,53.74,45.68,54.68
+ORD000109,2025-03-13,2025-03,IT,Italy,Europe,WEB,Website,Owned,BOOK00013,Set Me Free,5,1,0.0,17.46,17.46,20.9
+ORD000268,2025-03-13,2025-03,IT,Italy,Europe,APP,Mobile App,Owned,BOOK00001,A Light in the Attic,3,1,0.0,51.77,51.77,61.97
+ORD000086,2025-03-14,2025-03,BE,Belgium,Europe,APP,Mobile App,Owned,BOOK00006,The Requiem Red,1,7,0.1,22.65,142.69,170.82
+ORD000129,2025-03-14,2025-03,IT,Italy,Europe,WEB,Website,Owned,BOOK00001,A Light in the Attic,3,3,0.35,51.77,100.95,120.85
+ORD000178,2025-03-14,2025-03,FR,France,Europe,WEB,Website,Owned,BOOK00015,Rip it Up and Start Again,5,5,0.15,35.02,148.84,178.17
+ORD000047,2025-03-15,2025-03,BE,Belgium,Europe,WEB,Website,Owned,BOOK00012,Shakespeare's Sonnets,4,1,0.05,20.66,19.63,23.5
+ORD000139,2025-03-15,2025-03,IT,Italy,Europe,MKT,Marketplace,Partner,BOOK00001,A Light in the Attic,3,2,0.15,51.77,88.01,105.36
+ORD000157,2025-03-15,2025-03,BE,Belgium,Europe,WEB,Website,Owned,BOOK00005,Sapiens: A Brief History of Humankind,5,2,0.25,54.23,81.34,97.38
+ORD000084,2025-03-16,2025-03,IT,Italy,Europe,WEB,Website,Owned,BOOK00004,Sharp Objects,4,2,0.1,47.82,86.08,103.04
+ORD000344,2025-03-16,2025-03,DE,Germany,Europe,WEB,Website,Owned,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,4,0.05,22.6,85.88,102.81
+ORD000130,2025-03-19,2025-03,IT,Italy,Europe,APP,Mobile App,Owned,BOOK00012,Shakespeare's Sonnets,4,1,0.2,20.66,16.53,19.79
+ORD000138,2025-03-19,2025-03,BE,Belgium,Europe,WEB,Website,Owned,BOOK00003,Soumission,1,2,0.0,50.1,100.2,119.95
+ORD000185,2025-03-22,2025-03,IT,Italy,Europe,WEB,Website,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,2,0.05,33.34,63.35,75.83
+ORD000195,2025-03-22,2025-03,FR,France,Europe,APP,Mobile App,Owned,BOOK00011,"Starving Hearts (Triangular Trade Trilogy, #1)",2,2,0.2,13.99,22.38,26.8
+ORD000256,2025-03-22,2025-03,PT,Portugal,Europe,MKT,Marketplace,Partner,BOOK00005,Sapiens: A Brief History of Humankind,5,2,0.25,54.23,81.34,97.38
+ORD000045,2025-03-23,2025-03,IE,Ireland,Europe,APP,Mobile App,Owned,BOOK00015,Rip it Up and Start Again,5,4,0.05,35.02,133.08,159.31
+ORD000333,2025-03-23,2025-03,IT,Italy,Europe,APP,Mobile App,Owned,BOOK00020,It's Only the Himalayas,2,4,0.05,45.17,171.65,205.48
+ORD000166,2025-03-24,2025-03,FR,France,Europe,APP,Mobile App,Owned,BOOK00005,Sapiens: A Brief History of Humankind,5,2,0.1,54.23,97.61,116.85
+ORD000127,2025-03-25,2025-03,PT,Portugal,Europe,APP,Mobile App,Owned,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,3,0.15,22.6,57.63,68.99
+ORD000133,2025-03-25,2025-03,NL,Unknown (NL),,APP,Mobile App,Owned,BOOK00011,"Starving Hearts (Triangular Trade Trilogy, #1)",2,4,0.2,13.99,44.77,53.59
+ORD000283,2025-03-25,2025-03,FR,France,Europe,APP,Mobile App,Owned,BOOK00006,The Requiem Red,1,4,0.05,22.65,86.07,103.03
+ORD000317,2025-03-25,2025-03,FR,France,Europe,WEB,Website,Owned,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,1,0.0,17.93,17.93,21.46
+ORD000122,2025-03-26,2025-03,FR,France,Europe,WEB,Website,Owned,BOOK00015,Rip it Up and Start Again,5,4,0.25,35.02,105.06,125.77
+ORD000164,2025-03-26,2025-03,FR,France,Europe,WEB,Website,Owned,BOOK00001,A Light in the Attic,3,4,0.05,51.77,196.73,235.5
+ORD000255,2025-03-26,2025-03,BE,Belgium,Europe,APP,Mobile App,Owned,BOOK00017,Olio,1,3,0.15,23.88,60.89,72.9
+ORD000230,2025-03-27,2025-03,PT,Portugal,Europe,WEB,Website,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,5,0.0,33.34,166.7,199.56
+ORD000141,2025-03-29,2025-03,FR,France,Europe,APP,Mobile App,Owned,BOOK00005,Sapiens: A Brief History of Humankind,5,2,0.15,54.23,92.19,110.36
+ORD000197,2025-03-29,2025-03,DE,Germany,Europe,APP,Mobile App,Owned,BOOK00004,Sharp Objects,4,4,0.0,47.82,191.28,228.98
+ORD000340,2025-03-29,2025-03,IE,Ireland,Europe,WEB,Website,Owned,BOOK00005,Sapiens: A Brief History of Humankind,5,1,0.4,54.23,32.54,38.95
+ORD000199,2025-03-31,2025-03,IE,Ireland,Europe,APP,Mobile App,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,1,0.1,33.34,30.01,35.92
+ORD000123,2025-04-01,2025-04,ES,Spain,Europe,WEB,Website,Owned,BOOK00013,Set Me Free,5,3,0.0,17.46,52.38,62.7
+ORD000167,2025-04-01,2025-04,PT,Portugal,Europe,WEB,Website,Owned,BOOK00015,Rip it Up and Start Again,5,6,0.1,35.02,189.11,226.38
+ORD000236,2025-04-01,2025-04,FR,France,Europe,WEB,Website,Owned,BOOK00001,A Light in the Attic,3,1,0.2,51.77,41.42,49.58
+ORD000251,2025-04-01,2025-04,FR,France,Europe,APP,Mobile App,Owned,BOOK00012,Shakespeare's Sonnets,4,2,0.05,20.66,39.25,46.99
+ORD000059,2025-04-03,2025-04,IE,Ireland,Europe,WEB,Website,Owned,BOOK00004,Sharp Objects,4,1,0.3,47.82,33.47,40.07
+ORD000250,2025-04-03,2025-04,BE,Belgium,Europe,WEB,Website,Owned,BOOK00020,It's Only the Himalayas,2,2,0.05,45.17,85.82,102.74
+ORD000169,2025-04-04,2025-04,DE,Germany,Europe,APP,Mobile App,Owned,BOOK00003,Soumission,1,2,0.0,50.1,100.2,119.95
+ORD000305,2025-04-04,2025-04,IE,Ireland,Europe,WEB,Website,Owned,BOOK00019,Libertarianism for Beginners,2,5,0.25,51.33,192.49,230.43
+ORD000142,2025-04-06,2025-04,BE,Belgium,Europe,WEB,Website,Owned,BOOK00010,The Black Maria,1,1,0.05,52.15,49.54,59.31
+ORD000152,2025-04-06,2025-04,IE,Ireland,Europe,APP,Mobile App,Owned,BOOK00001,A Light in the Attic,3,1,0.25,51.77,38.83,46.48
+ORD000238,2025-04-06,2025-04,ES,Spain,Europe,APP,Mobile App,Owned,BOOK00010,The Black Maria,1,2,0.0,52.15,104.3,124.86
+ORD000241,2025-04-06,2025-04,DE,Germany,Europe,WEB,Website,Owned,BOOK00015,Rip it Up and Start Again,5,4,0.2,35.02,112.06,134.15
+ORD000248,2025-04-07,2025-04,FR,France,Europe,APP,Mobile App,Owned,BOOK00017,Olio,1,2,0.05,23.88,45.37,54.31
+ORD000053,2025-04-08,2025-04,IT,Italy,Europe,MKT,Marketplace,Partner,BOOK00019,Libertarianism for Beginners,2,1,0.2,51.33,41.06,49.16
+ORD000043,2025-04-09,2025-04,DE,Germany,Europe,WEB,Website,Owned,BOOK00016,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",3,3,0.0,57.25,171.75,205.6
+ORD000325,2025-04-10,2025-04,FR,France,Europe,WEB,Website,Owned,BOOK00010,The Black Maria,1,2,0.4,52.15,62.58,74.91
+ORD000327,2025-04-10,2025-04,IE,Ireland,Europe,MKT,Marketplace,Partner,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,1,0.25,33.34,25.01,29.93
+ORD000345,2025-04-10,2025-04,DE,Germany,Europe,WEB,Website,Owned,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,1,0.05,22.6,21.47,25.7
+ORD000220,2025-04-11,2025-04,FR,France,Europe,MKT,Marketplace,Partner,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,3,0.15,33.34,85.02,101.77
+ORD000257,2025-04-11,2025-04,FR,France,Europe,APP,Mobile App,Owned,BOOK00017,Olio,1,1,0.15,23.88,20.3,24.3
+ORD000313,2025-04-11,2025-04,ES,Spain,Europe,WEB,Website,Owned,BOOK00001,A Light in the Attic,3,3,0.0,51.77,155.31,185.92
+ORD000314,2025-04-11,2025-04,NL,Unknown (NL),,WEB,Website,Owned,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,1,0.0,17.93,17.93,21.46
+ORD000245,2025-04-12,2025-04,FR,France,Europe,WEB,Website,Owned,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,2,0.1,22.6,40.68,48.7
+ORD000351,2025-04-12,2025-04,BE,Belgium,Europe,WEB,Website,Owned,BOOK00020,It's Only the Himalayas,2,1,0.15,45.17,38.39,45.96
+ORD000134,2025-04-13,2025-04,FR,France,Europe,MKT,Marketplace,Partner,BOOK00019,Libertarianism for Beginners,2,3,0.0,51.33,153.99,184.34
+ORD000183,2025-04-13,2025-04,IT,Italy,Europe,WEB,Website,Owned,BOOK00013,Set Me Free,5,1,0.0,17.46,17.46,20.9
+ORD000051,2025-04-14,2025-04,FR,France,Europe,WEB,Website,Owned,BOOK00003,Soumission,1,1,0.15,50.1,42.59,50.98
+ORD000318,2025-04-14,2025-04,DE,Germany,Europe,APP,Mobile App,Owned,BOOK00001,A Light in the Attic,3,2,0.2,51.77,82.83,99.16
+ORD000063,2025-04-15,2025-04,ES,Spain,Europe,WEB,Website,Owned,BOOK00018,Mesaerion: The Best Science Fiction Stories 1800-1849,1,2,0.0,37.59,75.18,90.0
+ORD000083,2025-04-15,2025-04,FR,France,Europe,MKT,Marketplace,Partner,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,1,0.0,17.93,17.93,21.46
+ORD000088,2025-04-16,2025-04,BE,Belgium,Europe,WEB,Website,Owned,BOOK00010,The Black Maria,1,5,0.35,52.15,169.49,202.89
+ORD000239,2025-04-16,2025-04,FR,France,Europe,APP,Mobile App,Owned,BOOK00012,Shakespeare's Sonnets,4,2,0.25,20.66,30.99,37.1
+ORD000323,2025-04-16,2025-04,ES,Spain,Europe,WEB,Website,Owned,BOOK00018,Mesaerion: The Best Science Fiction Stories 1800-1849,1,1,0.15,37.59,31.95,38.25
+ORD000338,2025-04-18,2025-04,IE,Ireland,Europe,WEB,Website,Owned,BOOK00016,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",3,2,0.15,57.25,97.33,116.51
+ORD000094,2025-04-21,2025-04,BE,Belgium,Europe,WEB,Website,Owned,BOOK00012,Shakespeare's Sonnets,4,3,0.0,20.66,61.98,74.2
+ORD000341,2025-04-21,2025-04,FR,France,Europe,MKT,Marketplace,Partner,BOOK00005,Sapiens: A Brief History of Humankind,5,1,0.3,54.23,37.96,45.44
+ORD000101,2025-04-23,2025-04,ES,Spain,Europe,APP,Mobile App,Owned,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,2,0.05,17.93,34.07,40.78
+ORD000357,2025-04-24,2025-04,IE,Ireland,Europe,WEB,Website,Owned,BOOK00020,It's Only the Himalayas,2,2,0.05,45.17,85.82,102.74
+ORD000337,2025-04-25,2025-04,BE,Belgium,Europe,WEB,Website,Owned,BOOK00001,A Light in the Attic,3,2,0.2,51.77,82.83,99.16
+ORD000349,2025-04-25,2025-04,PT,Portugal,Europe,WEB,Website,Owned,BOOK00016,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",3,1,0.15,57.25,48.66,58.25
+ORD000316,2025-04-26,2025-04,DE,Germany,Europe,MKT,Marketplace,Partner,BOOK00018,Mesaerion: The Best Science Fiction Stories 1800-1849,1,2,0.05,37.59,71.42,85.5
+ORD000018,2025-04-27,2025-04,DE,Germany,Europe,MKT,Marketplace,Partner,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,8,0.05,17.93,136.27,163.13
+ORD000065,2025-04-27,2025-04,BE,Belgium,Europe,WEB,Website,Owned,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,4,0.15,22.6,76.84,91.99
+ORD000120,2025-04-27,2025-04,DE,Germany,Europe,WEB,Website,Owned,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,2,0.0,22.6,45.2,54.11
+ORD000308,2025-04-27,2025-04,DE,Germany,Europe,WEB,Website,Owned,BOOK00019,Libertarianism for Beginners,2,3,0.1,51.33,138.59,165.91
+ORD000186,2025-04-28,2025-04,FR,France,Europe,WEB,Website,Owned,BOOK00017,Olio,1,2,0.25,23.88,35.82,42.88
+ORD000270,2025-04-28,2025-04,FR,France,Europe,APP,Mobile App,Owned,BOOK00019,Libertarianism for Beginners,2,3,0.0,51.33,153.99,184.34
+ORD000096,2025-04-30,2025-04,BE,Belgium,Europe,WEB,Website,Owned,BOOK00010,The Black Maria,1,2,0.0,52.15,104.3,124.86
+ORD000150,2025-05-01,2025-05,NL,Unknown (NL),,WEB,Website,Owned,BOOK00012,Shakespeare's Sonnets,4,5,0.1,20.66,92.97,111.29
+ORD000046,2025-05-02,2025-05,BE,Belgium,Europe,WEB,Website,Owned,BOOK00019,Libertarianism for Beginners,2,4,0.0,51.33,205.32,245.79
+ORD000227,2025-05-02,2025-05,NL,Unknown (NL),,WEB,Website,Owned,BOOK00013,Set Me Free,5,4,0.1,17.46,62.86,75.24
+ORD000004,2025-05-07,2025-05,IT,Italy,Europe,MKT,Marketplace,Partner,BOOK00015,Rip it Up and Start Again,5,1,0.05,35.02,33.27,39.83
+ORD000205,2025-05-07,2025-05,IE,Ireland,Europe,MKT,Marketplace,Partner,BOOK00010,The Black Maria,1,5,0.0,52.15,260.75,312.14
+ORD000254,2025-05-07,2025-05,ES,Spain,Europe,WEB,Website,Owned,BOOK00003,Soumission,1,1,0.0,50.1,50.1,59.97
+ORD000165,2025-05-08,2025-05,IE,Ireland,Europe,WEB,Website,Owned,BOOK00003,Soumission,1,4,0.05,50.1,190.38,227.9
+ORD000151,2025-05-09,2025-05,DE,Germany,Europe,WEB,Website,Owned,BOOK00002,Tipping the Velvet,1,1,0.0,53.74,53.74,64.33
+ORD000179,2025-05-09,2025-05,FR,France,Europe,MKT,Marketplace,Partner,BOOK00015,Rip it Up and Start Again,5,2,0.05,35.02,66.54,79.65
+ORD000263,2025-05-09,2025-05,DE,Germany,Europe,WEB,Website,Owned,BOOK00002,Tipping the Velvet,1,2,0.0,53.74,107.48,128.66
+ORD000358,2025-05-10,2025-05,FR,France,Europe,MKT,Marketplace,Partner,BOOK00011,"Starving Hearts (Triangular Trade Trilogy, #1)",2,3,0.2,13.99,33.58,40.19
+ORD000020,2025-05-11,2025-05,NL,Unknown (NL),,WEB,Website,Owned,BOOK00003,Soumission,1,1,0.3,50.1,35.07,41.98
+ORD000013,2025-05-12,2025-05,BE,Belgium,Europe,WEB,Website,Owned,BOOK00011,"Starving Hearts (Triangular Trade Trilogy, #1)",2,2,0.1,13.99,25.18,30.15
+ORD000153,2025-05-12,2025-05,NL,Unknown (NL),,WEB,Website,Owned,BOOK00016,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",3,5,0.2,57.25,229.0,274.14
+ORD000163,2025-05-12,2025-05,PT,Portugal,Europe,WEB,Website,Owned,BOOK00003,Soumission,1,1,0.2,50.1,40.08,47.98
+ORD000044,2025-05-13,2025-05,FR,France,Europe,WEB,Website,Owned,BOOK00015,Rip it Up and Start Again,5,4,0.15,35.02,119.07,142.54
+ORD000081,2025-05-13,2025-05,ES,Spain,Europe,WEB,Website,Owned,BOOK00004,Sharp Objects,4,1,0.1,47.82,43.04,51.52
+ORD000171,2025-05-13,2025-05,IE,Ireland,Europe,WEB,Website,Owned,BOOK00005,Sapiens: A Brief History of Humankind,5,4,0.15,54.23,184.38,220.72
+ORD000307,2025-05-13,2025-05,PT,Portugal,Europe,WEB,Website,Owned,BOOK00003,Soumission,1,2,0.0,50.1,100.2,119.95
+ORD000312,2025-05-14,2025-05,IT,Italy,Europe,WEB,Website,Owned,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,5,0.0,22.6,113.0,135.27
+ORD000131,2025-05-17,2025-05,FR,France,Europe,WEB,Website,Owned,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,4,0.2,17.93,57.38,68.68
+ORD000221,2025-05-17,2025-05,NL,Unknown (NL),,WEB,Website,Owned,BOOK00001,A Light in the Attic,3,2,0.2,51.77,82.83,99.16
+ORD000201,2025-05-18,2025-05,IE,Ireland,Europe,APP,Mobile App,Owned,BOOK00019,Libertarianism for Beginners,2,1,0.15,51.33,43.63,52.23
+ORD000102,2025-05-19,2025-05,PT,Portugal,Europe,WEB,Website,Owned,BOOK00014,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),5,5,0.0,52.29,261.45,312.98
+ORD000110,2025-05-20,2025-05,PT,Portugal,Europe,WEB,Website,Owned,BOOK00018,Mesaerion: The Best Science Fiction Stories 1800-1849,1,1,0.3,37.59,26.31,31.5
+ORD000181,2025-05-20,2025-05,IT,Italy,Europe,WEB,Website,Owned,BOOK00010,The Black Maria,1,2,0.0,52.15,104.3,124.86
+ORD000025,2025-05-22,2025-05,IE,Ireland,Europe,WEB,Website,Owned,BOOK00012,Shakespeare's Sonnets,4,4,0.0,20.66,82.64,98.93
+ORD000143,2025-05-23,2025-05,DE,Germany,Europe,WEB,Website,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,3,0.05,33.34,95.02,113.75
+ORD000198,2025-05-23,2025-05,FR,France,Europe,MKT,Marketplace,Partner,BOOK00013,Set Me Free,5,2,0.1,17.46,31.43,37.62
+ORD000106,2025-05-24,2025-05,IE,Ireland,Europe,WEB,Website,Owned,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,2,0.0,17.93,35.86,42.93
+ORD000252,2025-05-24,2025-05,PT,Portugal,Europe,WEB,Website,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,2,0.0,33.34,66.68,79.82
+ORD000137,2025-05-25,2025-05,ES,Spain,Europe,APP,Mobile App,Owned,BOOK00003,Soumission,1,4,0.0,50.1,200.4,239.9
+ORD000192,2025-05-25,2025-05,DE,Germany,Europe,WEB,Website,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,1,0.15,33.34,28.34,33.92
+ORD000214,2025-05-25,2025-05,FR,France,Europe,WEB,Website,Owned,BOOK00020,It's Only the Himalayas,2,1,0.25,45.17,33.88,40.55
+ORD000285,2025-05-25,2025-05,DE,Germany,Europe,WEB,Website,Owned,BOOK00005,Sapiens: A Brief History of Humankind,5,3,0.1,54.23,146.42,175.28
+ORD000346,2025-05-25,2025-05,FR,France,Europe,APP,Mobile App,Owned,BOOK00003,Soumission,1,2,0.15,50.1,85.17,101.96
+ORD000170,2025-05-27,2025-05,ES,Spain,Europe,WEB,Website,Owned,BOOK00001,A Light in the Attic,3,3,0.0,51.77,155.31,185.92
+ORD000304,2025-05-27,2025-05,IT,Italy,Europe,WEB,Website,Owned,BOOK00004,Sharp Objects,4,1,0.0,47.82,47.82,57.25
+ORD000049,2025-05-28,2025-05,DE,Germany,Europe,MKT,Marketplace,Partner,BOOK00020,It's Only the Himalayas,2,2,0.3,45.17,63.24,75.7
+ORD000234,2025-05-30,2025-05,IT,Italy,Europe,WEB,Website,Owned,BOOK00009,The Boys in the Boat: Nine Americans and Their Epic Quest for Gold at the 1936 Berlin Olympics,4,1,0.25,22.6,16.95,20.29
+ORD000315,2025-05-30,2025-05,FR,France,Europe,WEB,Website,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,2,0.0,33.34,66.68,79.82
+ORD000331,2025-05-31,2025-05,IE,Ireland,Europe,APP,Mobile App,Owned,BOOK00016,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",3,4,0.0,57.25,229.0,274.14
+ORD000005,2025-06-02,2025-06,ES,Spain,Europe,MKT,Marketplace,Partner,BOOK00011,"Starving Hearts (Triangular Trade Trilogy, #1)",2,3,0.0,13.99,41.97,50.24
+ORD000085,2025-06-03,2025-06,IT,Italy,Europe,WEB,Website,Owned,BOOK00002,Tipping the Velvet,1,2,0.25,53.74,80.61,96.5
+ORD000119,2025-06-04,2025-06,FR,France,Europe,APP,Mobile App,Owned,BOOK00013,Set Me Free,5,3,0.25,17.46,39.29,47.03
+ORD000136,2025-06-04,2025-06,IT,Italy,Europe,APP,Mobile App,Owned,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,2,0.15,17.93,30.48,36.49
+ORD000190,2025-06-04,2025-06,DE,Germany,Europe,WEB,Website,Owned,BOOK00005,Sapiens: A Brief History of Humankind,5,2,0.05,54.23,103.04,123.35
+ORD000335,2025-06-04,2025-06,IE,Ireland,Europe,MKT,Marketplace,Partner,BOOK00017,Olio,1,1,0.0,23.88,23.88,28.59
+ORD000040,2025-06-05,2025-06,BE,Belgium,Europe,WEB,Website,Owned,BOOK00010,The Black Maria,1,4,0.3,52.15,146.02,174.8
+ORD000099,2025-06-05,2025-06,DE,Germany,Europe,MKT,Marketplace,Partner,BOOK00016,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",3,1,0.0,57.25,57.25,68.53
+ORD000189,2025-06-06,2025-06,FR,France,Europe,WEB,Website,Owned,BOOK00004,Sharp Objects,4,2,0.0,47.82,95.64,114.49
+ORD000247,2025-06-07,2025-06,DE,Germany,Europe,APP,Mobile App,Owned,BOOK00017,Olio,1,2,0.05,23.88,45.37,54.31
+ORD000298,2025-06-07,2025-06,BE,Belgium,Europe,WEB,Website,Owned,BOOK00016,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",3,1,0.0,57.25,57.25,68.53
+ORD000095,2025-06-08,2025-06,BE,Belgium,Europe,MKT,Marketplace,Partner,BOOK00002,Tipping the Velvet,1,2,0.15,53.74,91.36,109.36
+ORD000100,2025-06-08,2025-06,IT,Italy,Europe,APP,Mobile App,Owned,BOOK00015,Rip it Up and Start Again,5,3,0.2,35.02,84.05,100.61
+ORD000194,2025-06-08,2025-06,NL,Unknown (NL),,WEB,Website,Owned,BOOK00015,Rip it Up and Start Again,5,3,0.05,35.02,99.81,119.48
+ORD000273,2025-06-08,2025-06,NL,Unknown (NL),,MKT,Marketplace,Partner,BOOK00012,Shakespeare's Sonnets,4,1,0.3,20.66,14.46,17.31
+ORD000023,2025-06-09,2025-06,PT,Portugal,Europe,WEB,Website,Owned,BOOK00002,Tipping the Velvet,1,2,0.0,53.74,107.48,128.66
+ORD000350,2025-06-10,2025-06,NL,Unknown (NL),,WEB,Website,Owned,BOOK00003,Soumission,1,5,0.0,50.1,250.5,299.87
+ORD000193,2025-06-11,2025-06,ES,Spain,Europe,WEB,Website,Owned,BOOK00013,Set Me Free,5,3,0.05,17.46,49.76,59.57
+ORD000282,2025-06-11,2025-06,ES,Spain,Europe,WEB,Website,Owned,BOOK00017,Olio,1,1,0.25,23.88,17.91,21.44
+ORD000310,2025-06-12,2025-06,IT,Italy,Europe,WEB,Website,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,2,0.2,33.34,53.34,63.86
+ORD000001,2025-06-13,2025-06,ES,Spain,Europe,APP,Mobile App,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,3,0.0,33.34,100.02,119.73
+ORD000052,2025-06-14,2025-06,FR,France,Europe,WEB,Website,Owned,BOOK00005,Sapiens: A Brief History of Humankind,5,2,0.1,54.23,97.61,116.85
+ORD000226,2025-06-14,2025-06,DE,Germany,Europe,WEB,Website,Owned,BOOK00020,It's Only the Himalayas,2,4,0.0,45.17,180.68,216.29
+ORD000293,2025-06-15,2025-06,BE,Belgium,Europe,APP,Mobile App,Owned,BOOK00001,A Light in the Attic,3,4,0.15,51.77,176.02,210.71
+ORD000054,2025-06-16,2025-06,NL,Unknown (NL),,APP,Mobile App,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,3,0.0,33.34,100.02,119.73
+ORD000078,2025-06-16,2025-06,IE,Ireland,Europe,WEB,Website,Owned,BOOK00003,Soumission,1,2,0.1,50.1,90.18,107.95
+ORD000232,2025-06-16,2025-06,BE,Belgium,Europe,WEB,Website,Owned,BOOK00008,"The Coming Woman: A Novel Based on the Life of the Infamous Feminist, Victoria Woodhull",3,4,0.4,17.93,43.03,51.51
+ORD000277,2025-06-17,2025-06,BE,Belgium,Europe,MKT,Marketplace,Partner,BOOK00004,Sharp Objects,4,2,0.25,47.82,71.73,85.87
+ORD000267,2025-06-18,2025-06,DE,Germany,Europe,APP,Mobile App,Owned,BOOK00005,Sapiens: A Brief History of Humankind,5,4,0.15,54.23,184.38,220.72
+ORD000222,2025-06-19,2025-06,ES,Spain,Europe,MKT,Marketplace,Partner,BOOK00001,A Light in the Attic,3,3,0.0,51.77,155.31,185.92
+ORD000030,2025-06-20,2025-06,DE,Germany,Europe,WEB,Website,Owned,BOOK00001,A Light in the Attic,3,3,0.0,51.77,155.31,185.92
+ORD000213,2025-06-20,2025-06,FR,France,Europe,WEB,Website,Owned,BOOK00012,Shakespeare's Sonnets,4,3,0.1,20.66,55.78,66.78
+ORD000011,2025-06-21,2025-06,DE,Germany,Europe,MKT,Marketplace,Partner,BOOK00019,Libertarianism for Beginners,2,1,0.0,51.33,51.33,61.45
+ORD000037,2025-06-21,2025-06,DE,Germany,Europe,WEB,Website,Owned,BOOK00017,Olio,1,4,0.05,23.88,90.74,108.63
+ORD000079,2025-06-21,2025-06,NL,Unknown (NL),,WEB,Website,Owned,BOOK00014,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),5,4,0.15,52.29,177.79,212.83
+ORD000108,2025-06-21,2025-06,IT,Italy,Europe,WEB,Website,Owned,BOOK00016,"Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",3,1,0.1,57.25,51.52,61.68
+ORD000269,2025-06-21,2025-06,DE,Germany,Europe,MKT,Marketplace,Partner,BOOK00001,A Light in the Attic,3,2,0.1,51.77,93.19,111.55
+ORD000077,2025-06-22,2025-06,NL,Unknown (NL),,APP,Mobile App,Owned,BOOK00015,Rip it Up and Start Again,5,2,0.2,35.02,56.03,67.08
+ORD000168,2025-06-23,2025-06,PT,Portugal,Europe,WEB,Website,Owned,BOOK00014,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),5,2,0.0,52.29,104.58,125.19
+ORD000235,2025-06-25,2025-06,BE,Belgium,Europe,MKT,Marketplace,Partner,BOOK00005,Sapiens: A Brief History of Humankind,5,5,0.05,54.23,257.59,308.36
+ORD000339,2025-06-25,2025-06,FR,France,Europe,WEB,Website,Owned,BOOK00012,Shakespeare's Sonnets,4,4,0.0,20.66,82.64,98.93
+ORD000073,2025-06-26,2025-06,DE,Germany,Europe,WEB,Website,Owned,BOOK00007,The Dirty Little Secrets of Getting Your Dream Job,4,2,0.15,33.34,56.68,67.85
+ORD000068,2025-06-28,2025-06,ES,Spain,Europe,APP,Mobile App,Owned,BOOK00002,Tipping the Velvet,1,1,0.1,53.74,48.37,57.9
+ORD000082,2025-06-28,2025-06,FR,France,Europe,MKT,Marketplace,Partner,BOOK00018,Mesaerion: The Best Science Fiction Stories 1800-1849,1,1,0.0,37.59,37.59,45.0
+ORD000098,2025-06-29,2025-06,FR,France,Europe,MKT,Marketplace,Partner,BOOK00014,Scott Pilgrim's Precious Little Life (Scott Pilgrim #1),5,1,0.15,52.29,44.45,53.21

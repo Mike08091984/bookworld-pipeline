@@ -1,0 +1,4 @@
+﻿channel_code,channel_name,channel_group,total_orders,total_quantity,total_revenue_gbp,total_revenue_eur,avg_order_value_eur
+WEB,Website,Owned,146,373,12679.6,15178.72,103.96
+APP,Mobile App,Owned,54,138,4375.08,5237.42,96.99
+MKT,Marketplace,Partner,40,92,3004.27,3596.38,89.91

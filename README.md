@@ -22,6 +22,10 @@ API change ───┘                                                    └�
 | `data/raw/` | Données sources fournies : `sales_raw.csv`, `bookworld_reference.db` |
 | `data/bookworld_final.db` | Base finale produite par le pipeline (sans données personnelles) |
 | `data/rejected_rows.csv` | Lignes écartées au nettoyage et motif (sans données personnelles) |
+| `export.py` | Génère les jeux de données pour la visualisation et le tableau de bord. Point d'entrée : `python export.py` |
+| `data/exports/` | Jeux de données prêts à visualiser : 6 fichiers CSV + `bookworld_datasets.xlsx` (un onglet par jeu + onglet « Lisez-moi ») |
+| `docs/dashboard.html` | Tableau de bord interactif (s'ouvre dans le navigateur, sans installation) |
+| `docs/dashboard_template.html` | Modèle du tableau de bord, rempli par `export.py` |
 | `docs/schema_bdd.png` | Schéma de la base finale |
 | `docs/rapport_final.docx` | Rapport final |
 | `requirements.txt` | Dépendances Python |
@@ -56,6 +60,29 @@ Le script :
 6. (re)crée `data/bookworld_final.db` à partir de `schema_final.sql`.
 
 Le résultat est affiché dans la console et le détail des étapes est journalisé.
+
+## 2 bis. Générer les jeux de données pour la visualisation
+
+```bash
+python export.py
+```
+
+| Fichier (`data/exports/`) | Contenu | Lignes |
+|---|---|---|
+| `sales_detail.csv` | Détail des ventes (1 ligne = 1 commande) avec pays, région, canal, titre du livre, CA £ et € | 240 |
+| `sales_by_country.csv` | Indicateur métier : ventes par pays (+ panier moyen) | 8 |
+| `sales_by_month.csv` | Évolution mensuelle (janvier à juin 2025) | 6 |
+| `sales_by_channel.csv` | Ventes par canal (Website, Mobile App, Marketplace) | 3 |
+| `sales_by_book.csv` | Ventes par livre | 20 |
+| `sales_by_country_channel.csv` | Croisement pays × canal (tableau croisé, carte de chaleur) | 24 |
+| `bookworld_datasets.xlsx` | Tous les jeux ci-dessus, un onglet chacun, avec le dictionnaire des colonnes | — |
+
+- **Excel** : ouvrir `bookworld_datasets.xlsx` (filtres et en-têtes figés déjà en place).
+- **Power BI / Tableau** : importer `sales_detail.csv` (table de faits la plus complète) ; séparateur virgule, décimales avec un point, encodage UTF-8.
+- **Python** : `pandas.read_csv("data/exports/sales_detail.csv")`.
+- **Tableau de bord prêt à l'emploi** : double-cliquer sur `docs/dashboard.html`. Filtres par pays, canal et mois, bascule € / £, infobulles au survol, tableau des données sous chaque graphique.
+
+Aucun de ces fichiers ne contient de donnée personnelle.
 
 ## 3. Lancer l'API
 
